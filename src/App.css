@@ -107,6 +107,35 @@ main {
   color: #54463d;
 }
 
+.hero-text a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: #c9b49f;
+  text-underline-offset: 3px;
+}
+
+.hero-text a:hover {
+  color: #17120f;
+  text-decoration-color: currentColor;
+}
+
+.hero-translations {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 0 0 1em;
+  padding: 0;
+  list-style: none;
+}
+
+.hero-translations li {
+  padding: 4px 12px;
+  border: 1px solid #d9c8b8;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  color: #8f7660;
+}
+
 .hero-actions {
   display: flex;
   flex-wrap: wrap;

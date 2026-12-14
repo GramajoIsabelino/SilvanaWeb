@@ -17,8 +17,6 @@ export function Navbar() {
         Silvana Marconi
       </a>
 
-      <title className="brand">Silvana Marconi | Escritora y autora</title>
-
       <nav aria-label="Navegación principal">
         <ul className="nav-list">
           {links.map((link) => (
